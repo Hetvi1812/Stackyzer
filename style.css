@@ -1,0 +1,173 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* NAVBAR */
+.solvra-navbar {
+  background: linear-gradient(90deg, #8ec5a4, #9fd3b5);
+}
+
+.logo-text {
+  font-weight: 600;
+  font-size: 22px;
+}
+
+.contact-btn {
+  background: #000;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 50px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(180deg, #9fd3b5, #c4e3cf);
+}
+
+/* Badge */
+.badge-pill {
+  background: rgba(255,255,255,0.4);
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 14px;
+}
+
+/* Title */
+.hero-title {
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.hero-title .italic {
+  font-style: italic;
+  font-weight: 600;
+}
+
+.hero-text {
+  color: #444;
+  font-size: 16px;
+}
+
+/* Buttons */
+.btn-dark-custom {
+  background: #000;
+  color: #fff;
+  border-radius: 50px;
+}
+
+.btn-light-custom {
+  background: #fff;
+  color: #000;
+  border-radius: 50px;
+}
+
+/* IMAGE */
+.main-img {
+  border-radius: 40px;
+}
+
+/* Floating Cards */
+.floating-card {
+  position: absolute;
+  background: #fff;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.top-card {
+  top: 50px;
+  right: -20px;
+}
+
+.bottom-card {
+  bottom: 20px;
+  left: -20px;
+}
+
+/* AVATARS */
+.avatars img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  margin-right: -10px;
+}
+
+/* WHO SECTION */
+.who-section {
+  background: #f6f6f6;
+}
+
+.who-badge {
+  font-size: 15px;
+  background: #ececec;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.who-heading {
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.green {
+  color: #2ea36a;
+}
+
+.who-image img {
+  width: 100%;
+  border-radius: 26px;
+}
+
+.who-pills span {
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(6px);
+  padding: 7px 14px;
+  font-size: 12px;
+  border-radius: 999px;
+}
+
+/* STATS */
+.stats-wrap {
+  background: #f6f6f6;
+}
+
+.stat-card {
+  background: #eaeaea;
+  padding: 24px;
+  border-radius: 20px;
+}
+
+.stat-card h3 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.stat-card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.star {
+  color: #ffb400;
+}
+
+.stat-img img {
+  border-radius: 16px;
+}
+
+.stats-right p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+}
+
+.btn-dark {
+  background: #000;
+  color: #fff;
+  border-radius: 999px;
+}
